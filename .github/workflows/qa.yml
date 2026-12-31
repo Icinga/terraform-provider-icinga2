@@ -32,7 +32,7 @@ jobs:
         id: terraform
 
       - name: Set up golangci-lint
-        uses: golangci/golangci-lint-action@v9
+        uses: golangci/golangci-lint-action@v10
         with:
           install-only: true
 
